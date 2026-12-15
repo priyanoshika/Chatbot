@@ -1,0 +1,15 @@
+streamlit
+pandas
+python-dotenv
+langgraph
+langchain
+langchain-core
+langchain-community
+langchain-groq
+langchain-text-splitters
+chromadb
+sentence-transformers
+pypdf
+yt-dlp
+pydub
+faster-whisper
